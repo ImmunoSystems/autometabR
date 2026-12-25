@@ -6,7 +6,6 @@ type: software
 authors:
   - family-names: Cardoso Garcia
     given-names: Luiz Fernando
-    affiliation: Universidade Federal do Paraná
     orcid: "https://orcid.org/0000-0002-9616-0927"
 
 abstract: >
@@ -22,10 +21,10 @@ keywords:
   - bioinformatics
   - R
 
-version: "0.1.6"
+version: "0.2.0"
 date-released: 2026-06-05
 
-repository-code: "https://github.com/Luiz-Garcia-R/autometabR"
-url: "https://github.com/Luiz-Garcia-R/autometabR"
+repository-code: "https://github.com/ImmunoSystems/autometabR"
+url: "https://github.com/ImmunoSystems/autometabR"
 
 license: "MIT"

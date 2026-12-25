@@ -1,0 +1,10 @@
+---
+title: "Getting started with autometabR"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Getting started with autometabR}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+This vignette is currently under development and will be available in a future package update.

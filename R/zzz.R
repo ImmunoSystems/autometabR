@@ -14,6 +14,6 @@
     version_text, " loaded successfully!\n",
     "--------------------------------------------------\n",
     "A package for streamlined metabolomics data analysis.\n",
-    "GitHub: https://github.com/Luiz-Garcia-R/autometabR\n"
+    "GitHub: https://github.com/ImmunoSystems/autometabR\n"
   )
 }

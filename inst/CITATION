@@ -4,10 +4,9 @@ bibentry(
   bibtype = "Manual",
   title   = "autometabR: Tools for streamlined metabolomics data analysis",
   author  = person(
-    "Luiz Fernando", "Cardoso Garcia",
-    comment = "Universidade Federal do Paraná"
+    "Luiz Fernando", "Cardoso Garcia"
   ),
   year    = "2026",
-  note    = "R package version 0.1.6",
-  url     = "https://github.com/Luiz-Garcia-R/autometabR"
+  note    = "R package version 0.2.0",
+  url     = "https://github.com/ImmunoSystems/autometabR"
 )
